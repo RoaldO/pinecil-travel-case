@@ -9,8 +9,8 @@
 - [x] Design the Pinecil V2 travel case — spec: docs/superpowers/specs/2026-10-04-travel-case-design.md, plain-language: docs/model.md
 - [x] Model shell A/B + insert A/B, sections, viewer
 - [x] Chamfers: inserts on their print face, thin lead-in on insert A, shell B mouth
-- [ ] Owner review in the viewer
-- [ ] Confirm velcro width/thickness with the real strip
+- [x] Owner review in the viewer — done (Roald, 2026-12-06)
+- [x] Confirm velcro width/thickness with the real strip — done (Roald, 2026-12-06)
 - [x] Tip base (white rings) shape + stepped channel in insert A
 - [x] Tip shape past the collar: 5.5 sleeve envelope, straight bore in insert B
 - [x] Iron handle shape (tombstone pieces) + bore
@@ -31,5 +31,5 @@
       in both insert faces; the case widens to fit (docs/model.md "Magneetjes")
 - [x] Magnet size confirmed: ø3 × 2
 - [x] Test-print coupons (`make coupons`)
-- [ ] Print the coupons; correct clearances in params.py — plan: docs/testprint.md
-- [ ] Test print (shell B end cap + logo first?)
+- [x] Print the coupons; correct clearances in params.py — plan: docs/testprint.md — done (Roald, 2026-12-06)
+- [x] Test print (shell B end cap + logo first?) — done (Roald, 2026-12-06)
